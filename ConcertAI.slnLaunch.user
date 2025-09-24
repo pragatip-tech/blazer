@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ConcertAI.Services\\ConcertAI.Services.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ConcertAI.WebUI\\ConcertAI.WebUI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ConcertAI.WebApp\\ConcertAI.WebApp\\ConcertAI.WebApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
